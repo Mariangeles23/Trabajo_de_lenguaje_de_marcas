@@ -10,9 +10,9 @@
     <header class="sdaw-nav">
         <div class="container">
             <a href="index.html" class="logo">← VOLVER AL INICIO</a>
-            <nav>
-                <span class="active-page">TIENDA > CALL OF DUTY</span>
-            </nav>
+            <div class="divLogo">
+                <img id="imgLogo" src="multimedia/logosdaw.png">
+            </div>
         </div>
     </header>
 
@@ -21,8 +21,10 @@
             <h1>Call of Duty: Black Ops 7</h1>
             <div class="banner">
                 <div class="cod">
-                    <img id="imgCod"src="imagenes\cod.jpg">
-
+                    <video id="videoCod" autoplay muted loop playsinline>
+                        <source src="multimedia/cod.mp4" type="video/mp4">
+                        Tu navegador no soporta vídeos.
+                    </video>
                 </div>
                 <div class="game-info">
                     <p>Categoría: <span class="blue-text">Acción, FPS</span></p>
@@ -37,7 +39,7 @@
                 <div class="price-tags">
                     <span class="discount">-20%</span>
                     <span class="price">55,99€</span>
-                    <button class="btn-steam">Añadir al carro</button>
+                    <button class="btn-sdaw">Añadir al carro</button>
                 </div>
             </div>
         </section>
