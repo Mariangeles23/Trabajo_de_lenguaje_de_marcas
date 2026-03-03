@@ -32,11 +32,17 @@ body{
     color: var;
     
 }
-.game-page {
+.pagina-juego {
     max-width: 1000px;
     margin: 40px auto;
     padding: 20px;
     
+    
+}
+.header-juego {
+    margin-bottom: 30px; /* Para que el título no esté pegado al resto */
+    border-left: 5px solid #ff6600; /* Un detalle naranja para decorar */
+    padding-left: 15px;
 }
 h1 {
     font-size: 2.5rem;
@@ -65,7 +71,7 @@ h1 {
 #imgCod:hover {
     transform: scale(1.02);
 }
-.game-info {
+.info-juego {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -74,10 +80,10 @@ h1 {
     color: var;
     font-weight: bold;
 }
-.buy-section {
+.section-compra {
     margin-top: 30px;
 }
-.buy-box {
+.compra {
     background: linear-gradient(90deg, #1d2127 0%, #3b5f7c 100%);
     padding: 25px;
     border-radius: 4px;
