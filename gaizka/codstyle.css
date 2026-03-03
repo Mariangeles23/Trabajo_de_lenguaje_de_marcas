@@ -3,11 +3,13 @@ body{
   color: #c7d5e0;
   font-family: 'Motiva Sans', Sans-serif, Arial;
   margin: 0;
+  background-image: url("multimedia/cod.jpg");
 }
 .sdaw-nav {
     background: rgba(0, 0, 0, 0.8);
     padding: 15px 0;
-    border-bottom: 2px solid var(--naranja-bo);
+    border-bottom: 2px solid var;
+    
 }
 .sdaw-nav .container {
     max-width: 1000px;
@@ -19,7 +21,7 @@ body{
 }
 
 .logo {
-    color: var(--texto-gris);
+    color: var;
     text-decoration: none;
     font-weight: bold;
     transition: 0.3s;
@@ -27,12 +29,14 @@ body{
 .active-page {
     font-size: 0.8rem;
     letter-spacing: 1px;
-    color: var(--azul-steam);
+    color: var;
+    
 }
 .game-page {
     max-width: 1000px;
     margin: 40px auto;
     padding: 20px;
+    
 }
 h1 {
     font-size: 2.5rem;
@@ -49,6 +53,7 @@ h1 {
     padding: 20px;
     border-radius: 8px;
     box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    
 }
 #videoCod {
     width: 100%;
@@ -66,14 +71,14 @@ h1 {
     justify-content: center;
 }
 .blue-text {
-    color: var(--azul-steam);
+    color: var;
     font-weight: bold;
 }
 .buy-section {
     margin-top: 30px;
 }
 .buy-box {
-    background: linear-gradient(90deg, #1d2127 0%, #2a475e 100%);
+    background: linear-gradient(90deg, #1d2127 0%, #3b5f7c 100%);
     padding: 25px;
     border-radius: 4px;
     display: flex;
@@ -104,7 +109,7 @@ h1 {
     font-weight: bold;
 }
 .btn-sdaw {
-    background: linear-gradient(to bottom, #a4d007 0%, #536904 100%);
+    background: linear-gradient(to bottom, #87a713 0%, #c9e663 100%);
     border: none;
     color: white;
     padding: 15px 25px;
@@ -117,4 +122,9 @@ h1 {
     width: 40%;    
     max-width: 400px; 
     height: auto;
+}
+.requisitos{
+    border: 1px solid #cccccc; 
+    padding: 10px;             
+    text-align: left;
 }
