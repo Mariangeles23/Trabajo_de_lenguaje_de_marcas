@@ -1,0 +1,52 @@
+
+/*Fondo principal*/
+body{
+  background-color: #1b2838;
+  color: #c7d5e0;
+  font-family: 'Motiva Sans', Sans-serif, Arial;
+  margin: 0;
+}
+.container{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+/* encabezado y enlaces a subapginas*/
+.main-header {
+    background-color: var(--fondo-nav);
+    padding: 20px 0;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+/*zona ofertas, falta meter imagen*/
+.ofertas {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url();
+    background-size: cover;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* esto a futuro para poner el parallax que pide
+.parallax {
+  background-image: url("imagen.jpg");
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}*/
