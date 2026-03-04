@@ -3,11 +3,14 @@ body{
   color: #c7d5e0;
   font-family: 'Motiva Sans', Sans-serif, Arial;
   margin: 0;
+  background-image: url("multimedia/cod.jpg");
+  
 }
 .sdaw-nav {
     background: rgba(0, 0, 0, 0.8);
     padding: 15px 0;
-    border-bottom: 2px solid var(--naranja-bo);
+    border-bottom: 2px solid var;
+    
 }
 .sdaw-nav .container {
     max-width: 1000px;
@@ -16,23 +19,33 @@ body{
     justify-content: space-between;
     align-items: center;
     padding: 0 20px;
+    color: white !important;
 }
 
 .logo {
-    color: var(--texto-gris);
+    color: var;
     text-decoration: none;
     font-weight: bold;
     transition: 0.3s;
+    color: white ;
 }
 .active-page {
     font-size: 0.8rem;
     letter-spacing: 1px;
-    color: var(--azul-steam);
+    color: var;
+    
 }
-.game-page {
+.pagina-juego {
     max-width: 1000px;
     margin: 40px auto;
     padding: 20px;
+    
+    
+}
+.header-juego {
+    margin-bottom: 30px; 
+    border-left: 5px solid #ff6600; 
+    padding-left: 15px;
 }
 h1 {
     font-size: 2.5rem;
@@ -49,6 +62,7 @@ h1 {
     padding: 20px;
     border-radius: 8px;
     box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    
 }
 #videoCod {
     width: 100%;
@@ -60,27 +74,27 @@ h1 {
 #imgCod:hover {
     transform: scale(1.02);
 }
-.game-info {
+.info-juego {
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
 .blue-text {
-    color: var(--azul-steam);
+    color: var;
     font-weight: bold;
 }
-.buy-section {
+.section-compra {
     margin-top: 30px;
 }
-.buy-box {
-    background: linear-gradient(90deg, #1d2127 0%, #2a475e 100%);
+.compra {
+    background: linear-gradient(90deg, #1d2127 0%, #3b5f7c 100%);
     padding: 25px;
     border-radius: 4px;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
-.buy-box h3 {
+.compra h3 {
     margin: 0;
     color: white;
     font-size: 1.2rem;
@@ -104,7 +118,7 @@ h1 {
     font-weight: bold;
 }
 .btn-sdaw {
-    background: linear-gradient(to bottom, #a4d007 0%, #536904 100%);
+    background: linear-gradient(to bottom, #87a713 0%, #c9e663 100%);
     border: none;
     color: white;
     padding: 15px 25px;
@@ -117,4 +131,9 @@ h1 {
     width: 40%;    
     max-width: 400px; 
     height: auto;
+}
+.requisitos{
+    border: 1px solid #cccccc; 
+    padding: 10px;             
+    text-align: left;
 }
