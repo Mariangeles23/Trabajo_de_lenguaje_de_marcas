@@ -109,6 +109,36 @@ body {
     letter-spacing: 1px;
 }*/
 
+/* SECCION DE LAURA MEDINA*/
+body.sdaw1 {
+  background-color: #1b2838;
+  color: #c7d5e0;
+  font-family: "Motiva Sans", Sans-serif, Arial;
+  margin: 0;
+  background-image: url("../laura/multimedia/Terraria2.png");
+  background-repeat: no-repeat;
+}
+.compra h6 {
+  font: size 6px;
+  color: white;
+  font-style: italic;
+  font-weight: 100;
+  margin-bottom: 20px;
+  letter-spacing: -1px;
+}
+body.sdaw1 h1 {
+  color: black !important;
+}
+.section-compra-terraria .compra-terraria {
+  background: linear-gradient(90deg, #1d2127 0%, #3b5f7c 100%);
+  padding: 25px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+/*********************/
+
 /* SECCION DE GAIZKA GARRASTATXU*/
 body.sdaw3 {
   background-color: #1b2838; /**/
@@ -371,6 +401,10 @@ h1.pagina-juego {
 }
 
 .footer-section ul li a:hover {
+  color: #2ecc71; /* Verde al pasar el ratón */
+}
+
+.footer-section ul li a:hover {
   /**/
   color: #2ecc71;
 }
@@ -392,21 +426,22 @@ h1.pagina-juego {
 }
 /*********************/
 
-/*  PÁGINA "ACERCA DE" Realizado por Jorge >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> */
 
-/* 1. Resaltar link activo en el menú (solo en esta página) */
+/*  PAGINA "ACERCA DE" Realizado por Jorge >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> */
+
+/*  Resaltar link activo  */
 #pagina-acerca #link-activo {
   color: #ffffff;
   border-bottom: 2px solid #2ecc71;
   padding-bottom: 5px;
 }
 
-/* 2. Sección Banner Parallax */
+/* 2. Banner Parallax */
 #acerca-parallax {
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
     url("multimedia/acerca-parallax.png");
-  background-attachment: fixed; /* Esto crea el efecto Parallax */
+  background-attachment: fixed; /* efecto Parallax */
   background-size: cover;
   background-position: center;
   height: 40vh;
@@ -429,14 +464,14 @@ h1.pagina-juego {
   font-size: 1.5rem;
 }
 
-/* 3. Sección Texto y Vídeo (Grid) */
+/* 3. Sección Texto y Vídeo */
 #acerca-info {
   padding: 60px 0;
 }
 
 #acerca-grid-info {
   display: grid;
-  grid-template-columns: 1fr 1fr; /* Dos columnas iguales (Izquierda: Texto, Derecha: Vídeo) */
+  grid-template-columns: 1fr 1fr; /* Dos columnas iguales  */
   gap: 40px;
   align-items: center;
 }
@@ -455,24 +490,24 @@ h1.pagina-juego {
   text-align: justify;
 }
 
-/* Estilos de la caja y el reproductor de vídeo */
+/* vídeo */
 #acerca-reproductor-video {
-  width: 70%; /* Vídeo más pequeño, como pediste */
-  margin: 0 auto; /* Centrar el vídeo en su columna */
+  width: 70%; 
+  margin: 0 auto; 
   display: block;
   border-radius: 8px;
   border: 2px solid #2a475e;
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
 }
 
-/* 4. Tabla del Equipo (Estilo POTENTE y con diseño de "Caja") */
+/* 4. Tabla del Equipo */
 #acerca-seccion-equipo {
   padding: 40px 0 80px 0;
   text-align: center; /* Centramos el título y la tabla */
 }
 
 #acerca-seccion-equipo h2 {
-  color: #2ecc71; /* Verde corporativo de la tienda */
+  color: #2ecc71; 
   font-size: 2.2rem;
   margin-bottom: 30px;
 }
@@ -481,39 +516,39 @@ h1.pagina-juego {
   width: 80%;
   margin: 0 auto; /* Centra la tabla en la pantalla */
   border-collapse: collapse;
-  background-color: #2a475e; /* Fondo azul oscuro de las tarjetas de Steam */
+  background-color: #2a475e; 
   color: #ffffff;
   border-radius: 8px;
-  overflow: hidden; /* Importante para que no se salgan las esquinas cuadradas de las celdas */
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); /* Sombra espectacular */
+  overflow: hidden; 
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); /* Sombra  */
 }
 
 #acerca-tabla-equipo th,
 #acerca-tabla-equipo td {
   padding: 15px 20px;
-  text-align: left; /* Textos alineados a la izquierda para que se lean bien */
-  border-bottom: 1px solid #1b2838; /* Línea divisoria muy sutil y oscura */
+  text-align: left;  
+  border-bottom: 1px solid #1b2838; 
 }
 
 #acerca-tabla-equipo th {
-  background-color: #2ecc71; /* Cabecera llamativa en verde */
-  color: #1b2838; /* Letra oscura para máximo contraste */
+  background-color: #2ecc71; /* COlor de relleno de la tabla */
+  color: #1b2838; 
   text-transform: uppercase;
   font-weight: bold;
   font-size: 1.1rem;
 }
 
 #acerca-tabla-equipo tr:hover {
-  background-color: #3b5f7c; /* Efecto brillo al pasar el ratón por encima de una fila */
+  background-color: #3b5f7c; /* Para resaltar filas */
   transition: background-color 0.3s ease;
 }
 
-/* 5. Diseño Responsive (Para móviles) */
+/* 5. Diseño Para móviles) */
 @media (max-width: 768px) {
   #acerca-grid-info {
-    grid-template-columns: 1fr; /* El texto pasará arriba y el vídeo abajo */
+    grid-template-columns: 1fr; /
   }
   #acerca-tabla-equipo {
-    width: 95%; /* En móvil la tabla ocupa casi todo el ancho */
+    width: 95%; 
   }
 }
