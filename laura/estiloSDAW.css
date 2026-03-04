@@ -111,10 +111,35 @@ body{
     letter-spacing: 1px;
 }*/
 
-
-
-
-
+/* SECCION DE LAURA MEDINA*/
+body.sdaw1 {
+  background-color: #1b2838;
+  color: #c7d5e0;
+  font-family: 'Motiva Sans', Sans-serif, Arial;
+  margin: 0;
+  background-image: url("../laura/multimedia/Terraria2.png");
+  background-repeat: no-repeat;
+}
+.compra h6{
+    font: size 6px;
+    color: white;
+    font-style: italic;
+    font-weight: 100;
+    margin-bottom: 20px;
+    letter-spacing: -1px;
+}
+body.sdaw1 h1{
+    color: black !important;
+}
+.section-compra-terraria .compra-terraria { 
+    background: linear-gradient(90deg, #1d2127 0%, #3b5f7c 100%);
+    padding: 25px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/*********************/
 
 /* SECCION DE GAIZKA GARRASTATXU*/
 body.sdaw3 {
@@ -346,6 +371,11 @@ h1.pagina-juego{                                                        /**/
     transition: color 0.3s;
 }
 
+.footer-section ul li a:hover {
+    color: #2ecc71; /* Verde al pasar el ratón */
+}
+
+.footer-bottom {
 .footer-section ul li a:hover {                                             /**/
     color: #2ecc71; 
 }
