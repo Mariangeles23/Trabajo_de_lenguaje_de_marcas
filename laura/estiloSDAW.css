@@ -111,31 +111,36 @@ body{
     letter-spacing: 1px;
 }*/
 
+
+
+
+
+
 /* SECCION DE GAIZKA GARRASTATXU*/
 body.sdaw3 {
-  background-color: #1b2838;
+  background-color: #1b2838;                                         /**/
   color: #c7d5e0;
   font-family: 'Motiva Sans', Sans-serif, Arial;
   margin: 0;
   background-image: url("../gaizka/multimedia/cod.jpg");
 }
-body.sdaw4 {
+body.sdaw4 {                                                           /**/
   background-color: #1b2838;
   color: #c7d5e0;
   font-family: 'Motiva Sans', Sans-serif, Arial;
   margin: 0;
   background-image: url("../gaizka/multimedia/battlefield.jpg");
 }
-body.sdaw4 h1 {
+body.sdaw4 h1 {                                                        /**/
     color: black !important;
 }
-.sdaw-nav {
-    background: rgba(0, 0, 0, 0.8);
+.sdaw-nav {                                                            /**/
+    background: rgba(0, 0, 0, 0.8);                 
     padding: 15px 0;
     border-bottom: 2px solid var;
     
 }
-.sdaw-nav .container {
+.sdaw-nav .container {                                                 /**/
     max-width: 1000px;
     margin: auto;
     display: flex;
@@ -145,42 +150,47 @@ body.sdaw4 h1 {
     color: white !important;
 }
 
-.logo {
+.logo {                                                                /**/
     color: var;
     text-decoration: none;
     font-weight: bold;
     transition: 0.3s;
     color: white ;
 }
-.active-page {
+.active-page {                                                          /**/
     font-size: 0.8rem;
     letter-spacing: 1px;
     color: var;
     
 }
-.pagina-juego {
+.pagina-juego {                                                         /**/
     max-width: 1000px;
     margin: 40px auto;
     padding: 20px;
     
     
 }
-.header-juego {
+.header-juego {                                                         /**/
     margin-bottom: 30px; 
     border-left: 5px solid #ff6600; 
     padding-left: 15px;
+}   
+.header-juego2 {                                                        /**/
+    margin-bottom: 30px; 
+    border-left: 5px solid #3728b8; 
+    padding-left: 15px;
 }
-h1 {
+h1 {                                                                    /**/
     font-size: 2.5rem;
     color: white;
     text-transform: uppercase;
     margin-bottom: 20px;
     letter-spacing: -1px;
 }
-h1.pagina-juego{
+h1.pagina-juego{                                                        /**/
     color: black;
 }
-.banner {
+.banner {                                                               /**/
     display: grid;
     grid-template-columns: 2fr 1fr; 
     gap: 20px;
@@ -190,29 +200,29 @@ h1.pagina-juego{
     box-shadow: 0 10px 30px rgba(0,0,0,0.5);
     
 }
-#videoCod {
+#videoCod {                                                             /**/
     width: 100%;
     height: auto;
     border-radius: 4px;
     border: 1px solid #333;
     box-shadow: 0 0 15px rgba(255, 102, 0, 0.3); 
 }
-#imgCod:hover {
+#imgCod:hover {                                                         /**/
     transform: scale(1.02);
 }
-.info-juego {
+.info-juego {                                                           /**/
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
-.blue-text {
+.blue-text {                                                            /**/
     color: var;
     font-weight: bold;
 }
-.section-compra {
-    margin-top: 30px;
+.section-compra {                                                       /**/        
+    margin-top: 30px;   
 }
-.compra {
+.compra {                                                               /**/
     background: linear-gradient(90deg, #1d2127 0%, #3b5f7c 100%);
     padding: 25px;
     border-radius: 4px;
@@ -221,30 +231,30 @@ h1.pagina-juego{
     align-items: center;
 }
 
-.compra h3 {
+.compra h3 {                                                             /**/
     margin: 0;
     color: white;
     font-size: 1.2rem;
 }
-.price-tags {
+.price-tags {                                                             /**/
     background: #000;
     display: flex;
     align-items: center;
     border-radius: 3px;
     overflow: hidden;
 }
-.discount {
+.discount {                                                                /**/
     background: #4c6b22;
     color: #beee11;
     padding: 10px;
     font-size: 1.5rem;
     font-weight: bold;
 }
-.price {
+.price {                                                                    /**/
     padding: 0 15px;
     font-weight: bold;
 }
-.btn-sdaw {
+.btn-sdaw {                                                                 /**/
     background: linear-gradient(to bottom, #87a713 0%, #c9e663 100%);
     border: none;
     color: white;
@@ -254,43 +264,60 @@ h1.pagina-juego{
     text-shadow: 1px 1px rgba(0,0,0,0.3);
     transition: filter 0.2s;
 }
-.btn-sdaw:hover {
+.btn-sdaw:hover {                                                           /**/
     background: linear-gradient(to bottom, #8ed629 5%, #6aa621 95%);
     color: white; 
     box-shadow: 0 0 10px rgba(142, 214, 41, 0.5); 
     transform: translateY(-1px); 
 }
-#imgLogo{
+#imgLogo{                                                                   /**/
     width: 40%;    
     max-width: 400px; 
     height: auto;
 }
-.requisitos{
+.requisitos{                                                                /**/
     border: 1px solid #cccccc; 
     padding: 10px;             
     text-align: left;
 }
-.main-footer {
-    background-color: #000000; /* Negro puro para que resalte sobre el azul */
+.roadmap-section {                                                           /**/
+    margin-top: 40px;
+    background: rgba(22, 32, 45, 0.8); 
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #2a475e;
+}
+
+.roadmap-section h3 {                                                        /**/
+    color: white;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #66c0f4;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.main-footer {                                                              /**/
+    background-color: #000000;
     color: #8f98a0;
     padding: 40px 0 20px 0;
     margin-top: 50px;
     border-top: 1px solid #333;
 }
 
-.footer-content {
+.footer-content {                                                            /**/
     display: flex;
     justify-content: space-between;
     gap: 40px;
-    flex-wrap: wrap; /* Para que en el móvil se pongan uno debajo de otro */
+    flex-wrap: wrap; 
 }
 
-.footer-section {
+.footer-section {                                                            /**/       
     flex: 1;
     min-width: 200px;
 }
 
-.footer-section h4 {
+.footer-section h4 {                                                         /**/          
     color: white;
     margin-bottom: 15px;
     text-transform: uppercase;
@@ -298,32 +325,32 @@ h1.pagina-juego{
     letter-spacing: 1px;
 }
 
-.footer-section p {
+.footer-section p {                                                         /**/    
     font-size: 0.85rem;
     line-height: 1.5;
 }
 
-.footer-section ul {
+.footer-section ul {                                                        /**/    
     list-style: none;
     padding: 0;
 }
 
-.footer-section ul li {
+.footer-section ul li {                                                      /**/   
     margin-bottom: 8px;
 }
 
-.footer-section ul li a {
+.footer-section ul li a {                                                   /**/    
     color: #8f98a0;
     text-decoration: none;
     font-size: 0.85rem;
     transition: color 0.3s;
 }
 
-.footer-section ul li a:hover {
-    color: #2ecc71; /* Verde al pasar el ratón */
+.footer-section ul li a:hover {                                             /**/
+    color: #2ecc71; 
 }
 
-.footer-bottom {
+.footer-bottom {                                                              /**/  
     text-align: center;
     margin-top: 40px;
     padding-top: 20px;
@@ -331,7 +358,7 @@ h1.pagina-juego{
     font-size: 0.75rem;
 }
 
-.social-icons span {
+.social-icons span {                                                            /**/
     margin-right: 15px;
     cursor: pointer;
     font-weight: bold;
