@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SDAW - Acerca De Nosotros</title>
+    <link rel="stylesheet" href="estiloSDAW.css" />
+  </head>
+
+  <body id="pagina-acerca">
+    <!--  CABECERA  -->
+    <header class="main-header">
+      <div class="container">
+        <nav class="navbar">
+          <div class="divLogo">
+            <img
+              id="imgLogo"
+              src="../Jorge/multimedia/sdaw icono.png"
+              alt="Logo SDAW"
+            />
+          </div>
+          <ul class="nav-links">
+            <li><a href="index.html">JUEGOS</a></li>
+            <li><a href="acercade.html" id="link-activo">ACERCA DE</a></li>
+            <li><a href="foro.html">FORO</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAl >>>>>>>>>>"Acerca de"-->
+    <main id="acerca-main">
+      <!-- SECCIÓN 1: BANNER PARALLAX -->
+      <section id="acerca-parallax">
+        <div id="acerca-parallax-contenido">
+          <h1>Sobre Nosotros</h1>
+          <p>Conoce al equipo detrás de SDAW</p>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 2: TEXTO Y VÍDEO -->
+      <section id="acerca-info" class="container">
+        <div id="acerca-grid-info">
+          <!-- Columna Izquierda: Texto -->
+          <article id="acerca-articulo-texto">
+            <h2>¿Quiénes somos?</h2>
+            <p>
+              SDAW es una plataforma de videojuegos creada por un grupo de
+              amigos apasionados por el mundo <i>gaming</i>. Nuestro objetivo es
+              compartir nuestras recomendaciones, analizar las últimas
+              tendencias y crear una comunidad donde los jugadores puedan
+              conectar, debatir y disfrutar de su afición en conjunto.
+            </p>
+            <p>Misión: <span class="blue-text">Conectar Jugadores</span></p>
+            <p>Comunidad: <span class="blue-text">Activa y Creciendo</span></p>
+          </article>
+
+          <!-- Columna Derecha: Vídeo -->
+          <article id="acerca-articulo-video">
+            <video
+              id="acerca-reproductor-video"
+              autoplay
+              muted
+              loop
+              playsinline
+            >
+              <source
+                src="../Jorge/multimedia/video-acercade.mp4"
+                type="video/mp4"
+              />
+              Tu navegador no soporta el formato de vídeo.
+            </video>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 3: TABLA OBLIGATORIA -->
+
+        <section id="acerca-seccion-equipo" class="container">
+            <h2>Roles del Equipo de Desarrollo</h2>
+            
+            <table id="acerca-tabla-equipo">
+                <thead>
+                    <tr>
+                        <th>Nombre / Miembro</th>
+                        <th>Rol en el Proyecto</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Jorge</td>
+                        <td>Desarrollo de "Acerca de" y "Foro"</td>
+                    </tr>
+                    <tr>
+                        <td>Gaizka</td>
+                        <td>Diseño de Juegos (CoD, Battlefield)</td>
+                    </tr>
+                    <tr>
+                        <td>Laura</td>
+                        <td>Diseño de Juegos y Base de Datos y Backend</td>
+                    </tr>
+                    <tr>
+                        <td>Mary</td>
+                        <td>Dise;o de Juegos, Maquetación General y CSS</td>
+                    </tr>
+                    <tr>
+                        <td>Equipo SDAW</td>
+                        <td>Control de Calidad (Testing)</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+        </section>
+
+  <!-- FOOTER -->
+    <footer class="main-footer">
+    <div class="container footer-content">
+        <div class="footer-section">
+            <h4>SDAW Gaming Store</h4>
+            <p>Tu tienda de confianza para los mejores títulos de 2026. Calidad y precio en un solo lugar.</p>
+        </div>
+        <div class="footer-section">
+            <h4>Enlaces</h4>
+            <ul>
+                <li><a href="#">Privacidad</a></li>
+                <li><a href="#">Términos de servicio</a></li>
+                <li><a href="#">Soporte</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Síguenos</h4>
+            <div class="social-icons">
+                <span>𝕏</span> <span>Insta</span> <span>FB</span>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 SDAW Project - Todos los derechos reservados.</p>
+    </div>
+</footer>
+
+  </body>
+</html>
