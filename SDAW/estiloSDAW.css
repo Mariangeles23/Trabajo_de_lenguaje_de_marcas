@@ -121,7 +121,7 @@ body.sdaw2 {
   color: #ffffff;
   font-family: "Motiva Sans", Sans-serif, Arial;
   margin: 0;
-  background-image: url("multimedia/workontofondo.jpg");
+  background-image: url("multimedia/workonto.jpg");
   background-repeat: no-repeat;
 }
 
@@ -783,7 +783,7 @@ body.sdaw6 {
     font-weight: bold;
 }
 
-/* Para el contenedor de la lisita */
+/* Para el contenedor de la lista */
 .contenedor-lista {
     background: rgba(0, 0, 0, 0.35);
     border: 1px solid rgba(204, 34, 0, 0.3);
