@@ -553,18 +553,20 @@ h1.pagina-juego {
   }
 }
 
-/*****SECCION  MARY/*****/
-
+/*****************SECCION  MARY*******************/
+/*Para el titulo de la subpagina resident evil villague  y  para el fondo*/
 body.sdaw7 {
-    color: #cf2727 !important;
-    background-color: #0b1628;
-    background-image: url("../mary/fot_resident_fondo.jpg");
+    color: white !important;
+    background-color: rgb(141, 137, 137);
+    background-image: url("../SDAW/multimedia/Village-2.jpg");
    
 }
 
-/* Título en blanco */
-body.sdaw8  {
-    color: #ffffff !important;
+/* Para el titulo de la subpagina Layers of fear 2 y  para el fondo */
+body.sdaw8 {
+    color: white !important;
+    background-color: rgb(141, 137, 137);
+    background-image: url("../SDAW/multimedia/Layers-of-fear-3.jpg");
 }
 
 /* Acento rojo en el header del juego */
@@ -572,14 +574,14 @@ body.sdaw8  {
     border-left: 5px solid #cc2200;
 }
 
-/* ── FICHAS DE LOS LORDS ── */
+/* ─ FICHAS DE LOS LORDS ─ */
 .fichas-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 15px;
     margin-top: 15px;
 }
-
+/**/
 .ficha {
     background: rgba(0, 0, 0, 0.5);
     border: 1px solid rgba(255, 255, 255, 0.08);
@@ -589,31 +591,31 @@ body.sdaw8  {
     text-align: center;
     transition: transform 0.2s, box-shadow 0.2s;
 }
-
+/**/
 .ficha:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 20px rgba(204, 34, 0, 0.35);
 }
-
+/**/
 .ficha-icono {
     font-size: 2rem;
     margin-bottom: 8px;
 }
-
+/**/
 .ficha h4 {
     color: #bbee11;
     font-size: 0.85rem;
     margin-bottom: 5px;
     text-transform: uppercase;
 }
-
+/**/
 .ficha p {
     font-size: 0.78rem;
     color: #8f98a0;
     margin: 0;
 }
 
-/* ── DOS COLUMNAS ── */
+/* Para las dos columnas */
 .dos-columnas {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -621,14 +623,14 @@ body.sdaw8  {
     margin-top: 30px;
 }
 
-/* ── CONTENEDOR TABLA ── */
+/* Para la Tabla  */
 .contenedor-tabla {
     background: rgba(0, 0, 0, 0.35);
     border: 1px solid rgba(187, 238, 17, 0.2);
     border-radius: 6px;
     padding: 20px;
 }
-
+/**/
 .contenedor-tabla h2 {
     color: #bbee11;
     font-size: 1rem;
@@ -637,12 +639,12 @@ body.sdaw8  {
     padding-bottom: 6px;
     margin-bottom: 14px;
 }
-
+/**/
 .contenedor-tabla table {
     width: 100%;
     border-collapse: collapse;
 }
-
+/**/
 .contenedor-tabla th {
     background-color: #0b1628;
     color: #bbee11;
@@ -652,18 +654,18 @@ body.sdaw8  {
     font-size: 0.82rem;
     text-transform: uppercase;
 }
-
+/**/
 .contenedor-tabla td {
     padding: 8px 12px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
     font-size: 0.87rem;
     color: #c7d5e0;
 }
-
+/**/
 .contenedor-tabla tr:nth-child(even) td {
     background-color: rgba(11, 22, 40, 0.5);
 }
-
+/**/
 .contenedor-tabla td:last-child {
     color: #ffffff;
     font-weight: bold;
@@ -676,7 +678,7 @@ body.sdaw8  {
     border-radius: 6px;
     padding: 20px;
 }
-
+/**/
 .contenedor-lista h2 {
     color: #bbee11;
     font-size: 1rem;
@@ -685,7 +687,7 @@ body.sdaw8  {
     padding-bottom: 6px;
     margin-bottom: 14px;
 }
-
+/**/
 .contenedor-lista ul {
     list-style: none;
     padding: 0;
@@ -694,14 +696,14 @@ body.sdaw8  {
     flex-direction: column;
     gap: 8px;
 }
-
+/**/
 .contenedor-lista ul li {
     padding: 7px 10px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
     font-size: 0.88rem;
     color: #c7d5e0;
 }
-
+/**/
 .contenedor-lista ul li::before {
     content: "▸ ";
     color: #cc2200;
@@ -721,7 +723,7 @@ body.sdaw8  {
     position: relative;
     overflow: hidden;
 }
-
+/**/
 .animado::before {
     content: '';
     position: absolute;
@@ -729,12 +731,12 @@ body.sdaw8  {
     background: radial-gradient(ellipse at 50% 50%, rgba(204,34,0,0.1) 0%, transparent 70%);
     animation: pulso 2.5s ease-in-out infinite;
 }
-
+/**/
 @keyframes pulso {
     0%, 100% { opacity: 0.3; }
     50%       { opacity: 1; }
 }
-
+/**/
 .calavera {
     font-size: 2.5rem;
     position: relative;
@@ -742,34 +744,34 @@ body.sdaw8  {
     animation: oscilar 2s ease-in-out infinite;
     filter: drop-shadow(0 0 8px #cc2200);
 }
-
+/**/
 @keyframes oscilar {
     0%, 100% { transform: rotate(-10deg); }
     50%       { transform: rotate(10deg) scale(1.1); }
 }
-
+/**/
 .animado-texto {
     position: relative;
     z-index: 1;
 }
-
+/**/
 .animado-texto strong {
     display: block;
     color: #ffffff;
     font-size: 1rem;
     animation: parpadeo 2.5s linear infinite;
 }
-
+/**/
 @keyframes parpadeo {
     0%, 100% { opacity: 1; }
     50%       { opacity: 0.4; }
 }
-
+/**/
 .animado-texto span {
-    color: #8f98a0;
+    color: #929ba3;
     font-size: 0.85rem;
 }
-
+/**/
 .barra-animada {
     height: 4px;
     background: linear-gradient(to right, #cc2200, #bbee11);
