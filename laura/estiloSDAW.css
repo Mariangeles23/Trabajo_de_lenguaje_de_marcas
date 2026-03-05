@@ -375,7 +375,6 @@ h1.pagina-juego{                                                        /**/
     color: #2ecc71; /* Verde al pasar el ratón */
 }
 
-.footer-bottom {
 .footer-section ul li a:hover {                                             /**/
     color: #2ecc71; 
 }
@@ -393,4 +392,4 @@ h1.pagina-juego{                                                        /**/
     cursor: pointer;
     font-weight: bold;
 }
-/*********************/
+/*  */
