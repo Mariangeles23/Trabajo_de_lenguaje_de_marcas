@@ -140,15 +140,15 @@ body.sdaw1 h1 {
 /*********************/
 
 /* SECCION DE GAIZKA GARRASTATXU*/
-body.sdaw3 {
-  background-color: #1b2838; /**/
+body.sdaw3 {    /*Body específico de la página del cod*/
+  background-color: #1b2838; 
   color: #c7d5e0;
   font-family: "Motiva Sans", Sans-serif, Arial;
   margin: 0;
   background-image: url("../SDAW/multimedia/cod.jpg");
 }
 body.sdaw4 {
-  /**/
+              /*/*Body específico de la página del battlefield*/*/
   background-color: #1b2838;
   color: #c7d5e0;
   font-family: "Motiva Sans", Sans-serif, Arial;
