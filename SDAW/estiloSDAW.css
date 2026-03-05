@@ -538,8 +538,9 @@ h1.pagina-juego {
 }
 /*********************/
 
-
-/*  PAGINA "ACERCA DE" Realizado por Jorge >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> */
+/* >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+                  PAGINA "ACERCA DE" por Jorge 
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> */
 
 /*  Resaltar link activo  */
 #pagina-acerca #link-activo {
@@ -576,6 +577,55 @@ h1.pagina-juego {
   font-size: 1.5rem;
 }
 
+/* GALERÍA DESLIZANTE*/
+
+/*ventana de galeria */
+#acerca-galeria-slider {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  border-radius: 8px;
+  border: 2px solid #ffffff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+  margin-top: 25px;
+}
+
+/* carril de galeria  */
+#acerca-slider-track {
+  display: flex;
+  width: 400%;
+  height: 100%;
+  /*  animacion automatica */
+  animation: pasarGaleria 12s infinite alternate ease-in-out;
+}
+
+/*  Estilo de cada foto para que ocupen su espacio*/
+#acerca-slider-track img {
+  width: 25%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/*  desliza, Animacion  */
+@keyframes pasarGaleria {
+  0%,
+  25% {
+    transform: translateX(0);
+  } /* Enseña la foto 1 y desliza a las siguientes*/
+  40%,
+  50% {
+    transform: translateX(-25%);
+  }
+  80%,
+  75% {
+    transform: translateX(-50%);
+  }
+  80%,
+  100% {
+    transform: translateX(-75%);
+  }
+}
+
 /* 3. Sección Texto y Vídeo */
 #acerca-info {
   padding: 60px 0;
@@ -590,7 +640,7 @@ h1.pagina-juego {
 
 /* Estilos de la caja de texto */
 #acerca-articulo-texto h2 {
-  color: #2ecc71;
+  color: #ffffff;
   font-size: 2.2rem;
   margin-bottom: 20px;
 }
@@ -604,8 +654,8 @@ h1.pagina-juego {
 
 /* vídeo */
 #acerca-reproductor-video {
-  width: 70%; 
-  margin: 0 auto; 
+  width: 70%;
+  margin: 0 auto;
   display: block;
   border-radius: 8px;
   border: 2px solid #2a475e;
@@ -619,7 +669,7 @@ h1.pagina-juego {
 }
 
 #acerca-seccion-equipo h2 {
-  color: #2ecc71; 
+  color: #ffffff;
   font-size: 2.2rem;
   margin-bottom: 30px;
 }
@@ -628,23 +678,23 @@ h1.pagina-juego {
   width: 80%;
   margin: 0 auto; /* Centra la tabla en la pantalla */
   border-collapse: collapse;
-  background-color: #2a475e; 
+  background-color: #2a475e;
   color: #ffffff;
   border-radius: 8px;
-  overflow: hidden; 
+  overflow: hidden;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); /* Sombra  */
 }
 
 #acerca-tabla-equipo th,
 #acerca-tabla-equipo td {
   padding: 15px 20px;
-  text-align: left;  
-  border-bottom: 1px solid #1b2838; 
+  text-align: left;
+  border-bottom: 1px solid #ffffff;
 }
 
 #acerca-tabla-equipo th {
-  background-color: #2ecc71; /* COlor de relleno de la tabla */
-  color: #1b2838; 
+  background-color: #152b3d; /* COlor de relleno de la tabla */
+  color: #ffffff;
   text-transform: uppercase;
   font-weight: bold;
   font-size: 1.1rem;
@@ -655,16 +705,142 @@ h1.pagina-juego {
   transition: background-color 0.3s ease;
 }
 
-/* 5. Diseño Para móviles) */
-@media (max-width: 768px) {
-  #acerca-grid-info {
-    grid-template-columns: 1fr; /
-  }
-  #acerca-tabla-equipo {
-    width: 95%; 
-  }
+/* >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+                PAGINA "FORO"
+                   por Jorge
+   <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
+
+/* Resaltar link  */
+#pagina-foro #link-activo {
+  color: #ffffff;
+  border-bottom: 2px solid #2ecc71;
+  padding-bottom: 5px;
 }
 
+/* Banner Superior del Foro */
+#foro-banner {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(255, 255, 255, 0.151)),
+    url("multimedia/acerca-parallax.png");
+  background-attachment: fixed; /* efecto Parallax */
+  background-size: cover;
+  background-position: center;
+  height: 40vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border-bottom: 3px solid #2ecc71;
+}
+
+#foro-banner h1 {
+  color: white;
+  font-size: 3.5rem;
+  margin-bottom: 10px;
+}
+
+/* Estructura Principal a Dos Columnas */
+#foro-contenedor-principal {
+  display: grid;
+  grid-template-columns: 1fr 3fr; /* La barra de reglas ocupa 1 parte, el foro 3 partes */
+  gap: 30px;
+  padding-top: 40px;
+  padding-bottom: 80px;
+}
+
+/* Barra Lateral de Reglas Lista no numerada*/
+#foro-sidebar {
+  background-color: #2a475e;
+  padding: 25px;
+  border-radius: 8px;
+  height: fit-content;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+#foro-sidebar h3 {
+  color: #66c0f4;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #1b2838;
+  padding-bottom: 10px;
+}
+
+#foro-lista-reglas {
+  list-style-type: square;
+  padding-left: 20px;
+  color: #c7d5e0;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+#btn-nuevo-tema {
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* Fichas de Discusion */
+.foro-ficha {
+  background-color: #2a475e;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+  border-left: 5px solid #2ecc71;
+}
+
+.foro-ficha:hover {
+  transform: translateX(10px); /* resalto sobre las fichas */
+  background-color: #3b5f7c;
+  cursor: pointer;
+}
+
+.foro-icono {
+  font-size: 2.5rem;
+  background-color: #1b2838; /* Fondo oscuro detrás del icono */
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.foro-contenido {
+  flex-grow: 1; /* El texto ocupa el espacio central disponible */
+}
+
+.foro-contenido h4 {
+  color: #ffffff;
+  font-size: 1.3rem;
+  margin-bottom: 5px;
+}
+
+.foro-contenido p {
+  color: #c7d5e0;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.foro-meta {
+  font-size: 0.8rem;
+  color: #8f98a0;
+  background-color: #1b2838;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: right;
+  min-width: 140px;
+}
+
+/* >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+                PAGINA "FORO"
+                   por Jorge FIN
+   <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
 /*****SECCION ***************************************************** MARY/*****/
 /**/
 body.sdaw5{

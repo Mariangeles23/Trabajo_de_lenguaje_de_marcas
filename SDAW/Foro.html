@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SDAW - Foro</title>
+    <link rel="stylesheet" href="estiloSDAW.css" />
+  </head>
+
+  <body id="pagina-foro">
+    <!--  CABECERA  -->
+    <header class="main-header">
+      <div class="container">
+        <nav class="navbar">
+          <div class="divLogo">
+            <img
+              id="imgLogo"
+              src="../SDAW/multimedia/logosdaw.png"
+              alt="Logo SDAW"
+            />
+          </div>
+          <ul class="nav-links">
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="acercade.html">ACERCA DE</a></li>
+            <li><a href="foro.html" id="link-activo">FORO</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="foro-main">
+      <!-- BANNER DEL FORO -->
+      <section id="foro-banner">
+        <h1>Foro de la Comunidad</h1>
+        <p>
+          Únete a la conversación, resuelve dudas y conoce a otros jugadores
+        </p>
+      </section>
+
+      <!-- ESTRUCTURA A DOS COLUMNAS  -->
+      <div class="container" id="foro-contenedor-principal">
+        <!-- BARRA LATERAL Lista no numerada -->
+        <aside id="foro-sidebar">
+          <h3>📜 Reglas del Foro</h3>
+          <ul id="foro-lista-reglas">
+            <li>Respeto ante todo a los demás usuarios.</li>
+            <li>No hacer SPAM de otras tiendas.</li>
+            <li>Usar las categorías correctas para publicar.</li>
+            <li>No publicar spoilers de juegos sin avisar.</li>
+            <li>Diviértete y ayuda a la comunidad.</li>
+          </ul>
+
+          <button class="btn-sdaw" id="btn-nuevo-tema">Nuevo Tema +</button>
+        </aside>
+
+        <!-- ZONA CENTRAL: DISCUSIONES -->
+        <section id="foro-discusiones">
+          <!-- FICHA 1 -->
+          <article class="foro-ficha">
+            <div class="foro-icono">💬</div>
+            <div class="foro-contenido">
+              <h4>Presentaciones Generales</h4>
+              <p>
+                ¿Eres nuevo en SDAW? ¡Pasa por aquí, preséntate y cuéntanos
+                cuáles son tus juegos favoritos!
+              </p>
+            </div>
+            <div class="foro-meta">
+              <span>Respuestas: 142</span><br />
+              <span>Último post: hace 2h</span>
+            </div>
+          </article>
+
+          <!-- FICHA 2 -->
+          <article class="foro-ficha">
+            <div class="foro-icono">🎮</div>
+            <div class="foro-contenido">
+              <h4>Torneo Oficial Battlefield 6</h4>
+              <p>
+                Inscripciones abiertas para el torneo de este fin de semana.
+                Busca equipo o inscríbete con el tuyo.
+              </p>
+            </div>
+            <div class="foro-meta">
+              <span>Respuestas: 56</span><br />
+              <span>Último post: hace 5m</span>
+            </div>
+          </article>
+
+          <!-- FICHA 3 -->
+          <article class="foro-ficha">
+            <div class="foro-icono">🐛</div>
+            <div class="foro-contenido">
+              <h4>Reporte de Bugs - Call of Duty</h4>
+              <p>
+                Hilo oficial para reportar errores del juego tras la última
+                actualización. Los desarrolladores están leyendo.
+              </p>
+            </div>
+            <div class="foro-meta">
+              <span>Respuestas: 890</span><br />
+              <span>Último post: hace 1m</span>
+            </div>
+          </article>
+
+          <!-- FICHA 4 -->
+          <article class="foro-ficha">
+            <div class="foro-icono">💻</div>
+            <div class="foro-contenido">
+              <h4>Soporte Técnico SDAW</h4>
+              <p>
+                ¿Tienes problemas con tus compras o no te carga un juego? Entra
+                aquí para recibir ayuda del equipo.
+              </p>
+            </div>
+            <div class="foro-meta">
+              <span>Respuestas: 24</span><br />
+              <span>Último post: hace 1d</span>
+            </div>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <!--   Footer  -->
+    <footer class="main-footer">
+      <div class="container footer-content">
+        <div class="footer-section">
+          <h4>SDAW</h4>
+          <p>
+            Tu tienda de videojuegos de confianza. Encuentra las mejores ofertas
+            y únete a nuestra comunidad.
+          </p>
+        </div>
+        <div class="footer-section">
+          <h4>Enlaces Rápidos</h4>
+          <ul>
+            <li><a href="index.html">Inicio / Juegos</a></li>
+            <li><a href="acercade.html">Acerca de nosotros</a></li>
+            <li><a href="foro.html">Foro de la comunidad</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contacto</h4>
+          <ul>
+            <li>Soporte técnico</li>
+            <li>Trabaja con nosotros</li>
+            <li>Términos y Privacidad</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2024 SDAW Tienda de Juegos. Proyecto para Lenguajes de Marcas.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
