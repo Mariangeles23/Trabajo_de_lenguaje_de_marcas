@@ -49,27 +49,26 @@ body {
   font-weight: bold;
   text-transform: uppercase;
 }
-/*zona ofertas*/
+/*Aviso ofertas*/
 .ofertas {
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
     url("multimedia/ofertas\ invierno.png");
-
+  background-attachment: fixed;  /*Efecto Parallax*/
   background-size: cover; 
   background-position: center;
   background-repeat: no-repeat;
 
-  height: 350px;
-
+  height: 400px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-
   text-align: center;
   gap: 15px;
   color: white;
 }
+/*seccion juegos en index*/
 .juegos {
   text-align: center;
 }
@@ -108,6 +107,7 @@ body {
 }
 
 /* SECCION DE LAURA MEDINA */
+/* body subpagina terraria */
 body.sdaw1 {
   background-color: #1b2838;
   color: #fdfdfd;
@@ -116,15 +116,16 @@ body.sdaw1 {
   background-image: url("multimedia/terraria3.jpg");
   background-repeat: no-repeat;
 }
+/* body subpagina work on together */
 body.sdaw2 {
   background-color: #1b2838;
   color: #ffffff;
   font-family: "Motiva Sans", Sans-serif, Arial;
   margin: 0;
-  background-image: url("multimedia/workonto.jpg");
+  background-image: url("multimedia/workontofondo.jpg");
   background-repeat: no-repeat;
 }
-
+/* estilo subpaginas sdaw1-2 */
 .requisitos.sdaw1-2 {
   border: 1px solid #222c5fba;
   padding: 10px;
@@ -156,7 +157,7 @@ body.sdaw2 {
 /* Estilos para la Tabla de Ranking en index*/
 .ranking-section {
     padding: 50px 0;
-    background-color: rgba(0, 0, 0, 0.2); /* Fondo ligeramente distinto para separar secciones */
+    background-color: rgba(0, 0, 0, 0.2); 
 }
 
 .ranking-section h2 {
@@ -198,8 +199,16 @@ body.sdaw2 {
 /* Estilo para la primera columna (el número del puesto) */
 .ranking-table td:first-child {
     font-weight: bold;
-    color: #4996c3;
+    color: #ffffff;
     width: 30%;
+}
+/* Estilo para enlaces tabla ranking index */
+.tabla-info-juego a, 
+.ranking-table a {
+    text-decoration: none; 
+    color: inherit;        
+    font-weight: bold;
+    transition: 4s; 
 }
 
 /* --- ESTILO TABLAS SUPPAGINAS --- */
@@ -217,7 +226,7 @@ body.sdaw2 {
 }
 
 /* Colores según la subpágina (Criterio 1: Originalidad) */
-.sdaw1 { --color-tema: #31481dc8; } /* Verde para Terraria */
+.sdaw1 { --color-tema: #567d349c; } /* Verde para Terraria */
 .sdaw2 { --color-tema: #3b5f7c; } /* Azul para On-Together */
 
 .tabla-info-juego th {
@@ -227,7 +236,9 @@ body.sdaw2 {
     text-transform: uppercase;
     font-weight: bold;
 }
-
+.seccion-especial-tabla h2{
+  text-align: center;
+}
 .tabla-info-juego td {
     padding: 18px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
@@ -538,9 +549,8 @@ h1.pagina-juego {
 }
 /*********************/
 
-/* >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
-                  PAGINA "ACERCA DE" por Jorge 
- >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> */
+
+/*  PAGINA "ACERCA DE" Realizado por Jorge >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> */
 
 /*  Resaltar link activo  */
 #pagina-acerca #link-activo {
@@ -577,55 +587,6 @@ h1.pagina-juego {
   font-size: 1.5rem;
 }
 
-/* GALERÍA DESLIZANTE*/
-
-/*ventana de galeria */
-#acerca-galeria-slider {
-  width: 100%;
-  height: 220px;
-  overflow: hidden;
-  border-radius: 8px;
-  border: 2px solid #ffffff;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
-  margin-top: 25px;
-}
-
-/* carril de galeria  */
-#acerca-slider-track {
-  display: flex;
-  width: 400%;
-  height: 100%;
-  /*  animacion automatica */
-  animation: pasarGaleria 12s infinite alternate ease-in-out;
-}
-
-/*  Estilo de cada foto para que ocupen su espacio*/
-#acerca-slider-track img {
-  width: 25%;
-  height: 100%;
-  object-fit: cover;
-}
-
-/*  desliza, Animacion  */
-@keyframes pasarGaleria {
-  0%,
-  25% {
-    transform: translateX(0);
-  } /* Enseña la foto 1 y desliza a las siguientes*/
-  40%,
-  50% {
-    transform: translateX(-25%);
-  }
-  80%,
-  75% {
-    transform: translateX(-50%);
-  }
-  80%,
-  100% {
-    transform: translateX(-75%);
-  }
-}
-
 /* 3. Sección Texto y Vídeo */
 #acerca-info {
   padding: 60px 0;
@@ -640,7 +601,7 @@ h1.pagina-juego {
 
 /* Estilos de la caja de texto */
 #acerca-articulo-texto h2 {
-  color: #ffffff;
+  color: #2ecc71;
   font-size: 2.2rem;
   margin-bottom: 20px;
 }
@@ -654,8 +615,8 @@ h1.pagina-juego {
 
 /* vídeo */
 #acerca-reproductor-video {
-  width: 70%;
-  margin: 0 auto;
+  width: 70%; 
+  margin: 0 auto; 
   display: block;
   border-radius: 8px;
   border: 2px solid #2a475e;
@@ -669,7 +630,7 @@ h1.pagina-juego {
 }
 
 #acerca-seccion-equipo h2 {
-  color: #ffffff;
+  color: #2ecc71; 
   font-size: 2.2rem;
   margin-bottom: 30px;
 }
@@ -678,23 +639,23 @@ h1.pagina-juego {
   width: 80%;
   margin: 0 auto; /* Centra la tabla en la pantalla */
   border-collapse: collapse;
-  background-color: #2a475e;
+  background-color: #2a475e; 
   color: #ffffff;
   border-radius: 8px;
-  overflow: hidden;
+  overflow: hidden; 
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); /* Sombra  */
 }
 
 #acerca-tabla-equipo th,
 #acerca-tabla-equipo td {
   padding: 15px 20px;
-  text-align: left;
-  border-bottom: 1px solid #ffffff;
+  text-align: left;  
+  border-bottom: 1px solid #1b2838; 
 }
 
 #acerca-tabla-equipo th {
-  background-color: #152b3d; /* COlor de relleno de la tabla */
-  color: #ffffff;
+  background-color: #2ecc71; /* COlor de relleno de la tabla */
+  color: #1b2838; 
   text-transform: uppercase;
   font-weight: bold;
   font-size: 1.1rem;
@@ -705,364 +666,12 @@ h1.pagina-juego {
   transition: background-color 0.3s ease;
 }
 
-/* >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
-                PAGINA "FORO"
-                   por Jorge
-   <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
-
-/* Resaltar link  */
-#pagina-foro #link-activo {
-  color: #ffffff;
-  border-bottom: 2px solid #2ecc71;
-  padding-bottom: 5px;
-}
-
-/* Banner Superior del Foro */
-#foro-banner {
-  background-image:
-    linear-gradient(rgba(0, 0, 0, 0.6), rgba(255, 255, 255, 0.151)),
-    url("multimedia/acerca-parallax.png");
-  background-attachment: fixed; /* efecto Parallax */
-  background-size: cover;
-  background-position: center;
-  height: 40vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  border-bottom: 3px solid #2ecc71;
-}
-
-#foro-banner h1 {
-  color: white;
-  font-size: 3.5rem;
-  margin-bottom: 10px;
-}
-
-/* Estructura Principal a Dos Columnas */
-#foro-contenedor-principal {
-  display: grid;
-  grid-template-columns: 1fr 3fr; /* La barra de reglas ocupa 1 parte, el foro 3 partes */
-  gap: 30px;
-  padding-top: 40px;
-  padding-bottom: 80px;
-}
-
-/* Barra Lateral de Reglas Lista no numerada*/
-#foro-sidebar {
-  background-color: #2a475e;
-  padding: 25px;
-  border-radius: 8px;
-  height: fit-content;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
-}
-
-#foro-sidebar h3 {
-  color: #66c0f4;
-  margin-bottom: 15px;
-  border-bottom: 1px solid #1b2838;
-  padding-bottom: 10px;
-}
-
-#foro-lista-reglas {
-  list-style-type: square;
-  padding-left: 20px;
-  color: #c7d5e0;
-  line-height: 1.8;
-  margin-bottom: 25px;
-}
-
-#btn-nuevo-tema {
-  width: 100%;
-  margin-top: 10px;
-}
-
-/* Fichas de Discusion */
-.foro-ficha {
-  background-color: #2a475e;
-  border-radius: 8px;
-  padding: 20px;
-  margin-bottom: 20px;
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  transition:
-    transform 0.2s ease,
-    background-color 0.2s ease;
-  border-left: 5px solid #2ecc71;
-}
-
-.foro-ficha:hover {
-  transform: translateX(10px); /* resalto sobre las fichas */
-  background-color: #3b5f7c;
-  cursor: pointer;
-}
-
-.foro-icono {
-  font-size: 2.5rem;
-  background-color: #1b2838; /* Fondo oscuro detrás del icono */
-  width: 70px;
-  height: 70px;
-  border-radius: 50%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-shrink: 0;
-}
-
-.foro-contenido {
-  flex-grow: 1; /* El texto ocupa el espacio central disponible */
-}
-
-.foro-contenido h4 {
-  color: #ffffff;
-  font-size: 1.3rem;
-  margin-bottom: 5px;
-}
-
-.foro-contenido p {
-  color: #c7d5e0;
-  font-size: 0.95rem;
-  margin: 0;
-}
-
-.foro-meta {
-  font-size: 0.8rem;
-  color: #8f98a0;
-  background-color: #1b2838;
-  padding: 10px;
-  border-radius: 6px;
-  text-align: right;
-  min-width: 140px;
-}
-
-/* >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
-                PAGINA "FORO"
-                   por Jorge FIN
-   <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<*/
-/*****SECCION ***************************************************** MARY/*****/
-/**/
-body.sdaw5{
-    color: #ece4e4 !important;
-    background-color: #1b2838;
-    background-image: url("../SDAW/multimedia/fondo_resident_evil0.jpg");
-   
-}
-
-/* Título en blanco */
-body.sdaw6{
-    color: #ffffff !important;
-    background-color: #1b2838;
-    background-image: url("../SDAW/multimedia/Fondo_layers_of_fear2.jpg");
-}
-
-/* Acento rojo en el header del juego */
-.header-juego {
-    border-left: 5px solid #cc2200;
-}
-
-/*  Para las fichas de los lords */
-.fichas-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 15px;
-    margin-top: 15px;
-}
-/**/
-.ficha {
-    background: rgba(0, 0, 0, 0.5);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-top: 3px solid #cc2200;
-    border-radius: 4px;
-    padding: 15px;
-    text-align: center;
-    transition: transform 0.2s, box-shadow 0.2s;
-}
-/**/
-.ficha:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(204, 34, 0, 0.35);
-}
-/**/
-.ficha-icono {
-    font-size: 2rem;
-    margin-bottom: 8px;
-}
-/**/
-.ficha h4 {
-    color: #bbee11;
-    font-size: 0.85rem;
-    margin-bottom: 5px;
-    text-transform: uppercase;
-}
-/**/
-.ficha p {
-    font-size: 0.78rem;
-    color: #8f98a0;
-    margin: 0;
-}
-
-/*Para las dos columnas */
-.dos-columnas {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-    margin-top: 30px;
-}
-
-/* Para el contenedor de la tabla */
-.contenedor-tabla {
-    background: rgba(0, 0, 0, 0.35);
-    border: 1px solid rgba(187, 238, 17, 0.2);
-    border-radius: 6px;
-    padding: 20px;
-}
-/**/
-.contenedor-tabla h2 {
-    color: #bbee11;
-    font-size: 1rem;
-    text-transform: uppercase;
-    border-bottom: 2px solid #cc2200;
-    padding-bottom: 6px;
-    margin-bottom: 14px;
-}
-/**/
-.contenedor-tabla table {
-    width: 100%;
-    border-collapse: collapse;
-}
-/**/
-.contenedor-tabla th {
-    background-color: #0b1628;
-    color: #bbee11;
-    text-align: left;
-    padding: 9px 12px;
-    border-bottom: 2px solid #cc2200;
-    font-size: 0.82rem;
-    text-transform: uppercase;
-}
-/**/
-.contenedor-tabla td {
-    padding: 8px 12px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-    font-size: 0.87rem;
-    color: #c7d5e0;
-}
-/**/
-.contenedor-tabla tr:nth-child(even) td {
-    background-color: rgba(11, 22, 40, 0.5);
-}
-/**/
-.contenedor-tabla td:last-child {
-    color: #ffffff;
-    font-weight: bold;
-}
-
-/* Para el contenedor de la lista */
-.contenedor-lista {
-    background: rgba(0, 0, 0, 0.35);
-    border: 1px solid rgba(204, 34, 0, 0.3);
-    border-radius: 6px;
-    padding: 20px;
-}
-/**/
-.contenedor-lista h2 {
-    color: #bbee11;
-    font-size: 1rem;
-    text-transform: uppercase;
-    border-bottom: 2px solid #cc2200;
-    padding-bottom: 6px;
-    margin-bottom: 14px;
-}
-/**/
-.contenedor-lista ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-}
-/**/
-.contenedor-lista ul li {
-    padding: 7px 10px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-    font-size: 0.88rem;
-    color: #c7d5e0;
-}
-/**/
-.contenedor-lista ul li::before {
-    content: "▸ ";
-    color: #cc2200;
-    font-weight: bold;
-}
-
-/* ELEMENTO ANIMADO */
-.animado {
-    margin-top: 30px;
-    background: #0b1628;
-    border: 1px solid rgba(204, 34, 0, 0.5);
-    border-radius: 4px;
-    padding: 20px 25px;
-    display: flex;
-    align-items: center;
-    gap: 18px;
-    position: relative;
-    overflow: hidden;
-}
-/**/
-.animado::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: radial-gradient(ellipse at 50% 50%, rgba(204,34,0,0.1) 0%, transparent 70%);
-    animation: pulso 2.5s ease-in-out infinite;
-}
-/**/
-@keyframes pulso {
-    0%, 100% { opacity: 0.3; }
-    50%       { opacity: 1; }
-}
-/**/
-.calavera {
-    font-size: 2.5rem;
-    position: relative;
-    z-index: 1;
-    animation: oscilar 2s ease-in-out infinite;
-    filter: drop-shadow(0 0 8px #cc2200);
-}
-/**/
-@keyframes oscilar {
-    0%, 100% { transform: rotate(-10deg); }
-    50%       { transform: rotate(10deg) scale(1.1); }
-}
-/**/
-.animado-texto {
-    position: relative;
-    z-index: 1;
-}
-/**/
-.animado-texto strong {
-    display: block;
-    color: #ffffff;
-    font-size: 1rem;
-    animation: parpadeo 2.5s linear infinite;
-}
-/**/
-@keyframes parpadeo {
-    0%, 100% { opacity: 1; }
-    50%       { opacity: 0.4; }
-}
-/**/
-.animado-texto span {
-    color: #8f98a0;
-    font-size: 0.85rem;
-}
-/**/
-.barra-animada {
-    height: 4px;
-    background: linear-gradient(to right, #cc2200, #bbee11);
-    animation: crecer 2s ease-in-out infinite alternate;
-    transform-origin: left;
+/* 5. Diseño Para móviles) */
+@media (max-width: 768px) {
+  #acerca-grid-info {
+    grid-template-columns: 1fr; /
+  }
+  #acerca-tabla-equipo {
+    width: 95%; 
+  }
 }
