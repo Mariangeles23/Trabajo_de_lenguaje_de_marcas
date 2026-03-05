@@ -667,15 +667,15 @@ h1.pagina-juego {
 
 /*****SECCION ***************************************************** MARY/*****/
 /**/
-body.sdaw5 {
+body.sdaw5{
     color: #ece4e4 !important;
     background-color: #1b2838;
-    background-image: url("../SDAW/multimedia/Fondo_resident_evil.jpg");
+    background-image: url("../SDAW/multimedia/fondo_resident_evil0.jpg");
    
 }
 
 /* Título en blanco */
-body.sdaw6 {
+body.sdaw6{
     color: #ffffff !important;
     background-color: #1b2838;
     background-image: url("../SDAW/multimedia/Fondo_layers_of_fear2.jpg");
