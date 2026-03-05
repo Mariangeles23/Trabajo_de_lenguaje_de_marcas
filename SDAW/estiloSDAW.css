@@ -17,14 +17,18 @@ body {
   color: white !important;
 }
 #imgLogo {
-  width: 40%;
-  max-width: 400px;
-  height: auto;
+  width: auto;
+  height: 40px;
+  display: block;
 }
-/* encabezado y enlaces a subapginas*/
+/* Encabezado y enlaces a subapginas*/
 .main-header {
-  background-color: var(--fondo-nav);
-  padding: 20px 0;
+  background-color: #1b2838;
+  padding: 3px 0;
+  position:sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid#2a475e;
 }
 .navbar {
   display: flex;
@@ -51,11 +55,11 @@ body {
     linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
     url("multimedia/ofertas\ invierno.png");
 
-  background-size: cover; /* o porcentajes si quieres */
+  background-size: cover; 
   background-position: center;
   background-repeat: no-repeat;
 
-  height: 350px; /* ajusta según lo que quieras */
+  height: 350px;
 
   display: flex;
   flex-direction: column;
@@ -98,38 +102,49 @@ body {
   color: white !important;
   display: block;
 }
-/* esto a futuro para poner el parallax que pide
-.parallax {
-  background-image: url("imagen.jpg");
-  background-attachment: fixed;
-  background-size: cover;
-  background-position: center;
-  color: #ffffff;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}*/
+.game-card:hover { /*HOVER:Efecto luz blanca y cajas que se mueven*/ 
+  transform: translateY(-10px); 
+  box-shadow: 0 10px 20px rgba(251, 251, 251, 0.3);
+}
 
-/* SECCION DE LAURA MEDINA*/
+/* SECCION DE LAURA MEDINA */
 body.sdaw1 {
   background-color: #1b2838;
-  color: #c7d5e0;
+  color: #fdfdfd;
   font-family: "Motiva Sans", Sans-serif, Arial;
   margin: 0;
-  background-image: url("../SDAW/multimedia/Terraria2.png");
+  background-image: url("multimedia/terraria3.jpg");
   background-repeat: no-repeat;
 }
-.compra h6 {
-  font: size 6px;
-  color: white;
-  font-style: italic;
-  font-weight: 100;
-  margin-bottom: 20px;
-  letter-spacing: -1px;
+body.sdaw2 {
+  background-color: #1b2838;
+  color: #ffffff;
+  font-family: "Motiva Sans", Sans-serif, Arial;
+  margin: 0;
+  background-image: url("multimedia/workontofondo.jpg");
+  background-repeat: no-repeat;
 }
-body.sdaw1 h1 {
-  color: black !important;
+
+.requisitos.sdaw1-2 {
+  border: 1px solid #222c5fba;
+  padding: 10px;
+  text-align: left;
+  background: rgba(42, 61, 99, 0.647);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  border-radius: 8px;
 }
-.section-compra-terraria .compra-terraria {
+
+.banner.sdaw1-2 {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  background: rgba(56, 56, 56, 0.51);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.section-compra .compra-terraria {
   background: linear-gradient(90deg, #1d2127 0%, #3b5f7c 100%);
   padding: 25px;
   border-radius: 4px;
@@ -137,6 +152,101 @@ body.sdaw1 h1 {
   justify-content: space-between;
   align-items: center;
 }
+
+/* Estilos para la Tabla de Ranking en index*/
+.ranking-section {
+    padding: 50px 0;
+    background-color: rgba(0, 0, 0, 0.2); /* Fondo ligeramente distinto para separar secciones */
+}
+
+.ranking-section h2 {
+  text-align: center;
+}
+
+.ranking-table {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #2a475e;
+    color: white;
+    border-radius: 8px;
+    overflow: hidden; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.ranking-table th {
+    background-color: #a8bdc9; 
+    color: #1b2838;
+    padding: 15px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.ranking-table td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #1b2838;
+}
+
+/* Efecto hover en las filas de la tabla */
+.ranking-table tr:hover {
+    background-color: #3b5f7c;
+    transition: background-color 0.3s ease;
+}
+
+/* Estilo para la primera columna (el número del puesto) */
+.ranking-table td:first-child {
+    font-weight: bold;
+    color: #4996c3;
+    width: 30%;
+}
+
+/* --- ESTILO TABLAS SUPPAGINAS --- */
+
+.tabla-info-juego {
+    width: 100%;
+    max-width: 850px;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: rgba(255, 255, 255, 0.338); 
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: 2px solid var(--color-tema);
+}
+
+/* Colores según la subpágina (Criterio 1: Originalidad) */
+.sdaw1 { --color-tema: #31481dc8; } /* Verde para Terraria */
+.sdaw2 { --color-tema: #3b5f7c; } /* Azul para On-Together */
+
+.tabla-info-juego th {
+    background: linear-gradient(180deg, var(--color-tema) 0%, rgba(0,0,0,0.2) 100%);
+    color: #ffffff;
+    padding: 15px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.tabla-info-juego td {
+    padding: 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: #c7d5e0;
+    text-align: center;
+}
+
+/* Animación Hover */
+.tabla-info-juego tr:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+    transition: 0.3s ease;
+}
+
+.tabla-info-juego td:first-child {
+    color: #c7d5e0;
+    font-weight: bold;
+    width: 35%;
+}
+
 /*********************/
 
 /* SECCION DE GAIZKA GARRASTATXU*/
@@ -164,6 +274,8 @@ body.sdaw4 h1 {
   background: rgba(0, 0, 0, 0.8);
   padding: 15px 0;
   border-bottom: 2px solid var;
+  position:sticky;
+  top: 0%;
 }
 .sdaw-nav .container {
   /**/
@@ -172,7 +284,7 @@ body.sdaw4 h1 {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0 20px;
+  padding: 10px;
   color: white !important;
 }
 
@@ -225,10 +337,10 @@ h1.pagina-juego {
   display: grid;
   grid-template-columns: 2fr 1fr;
   gap: 20px;
-  background: rgba(0, 0, 0, 0.4);
+  background: rgba(0, 0, 0, 0.166);
   padding: 20px;
   border-radius: 8px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.314);
 }
 #videoCod {
   /**/
@@ -778,5 +890,3 @@ body.sdaw8   {
     animation: crecer 2s ease-in-out infinite alternate;
     transform-origin: left;
 }
-
-
