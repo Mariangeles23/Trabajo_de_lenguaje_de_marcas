@@ -261,15 +261,16 @@ body.sdaw2 {
 /*********************/
 
 /* SECCION DE GAIZKA GARRASTATXU*/
-body.sdaw3 {
-  background-color: #1b2838; /**/
+/*JUEGOS CALL OF DUTY Y BATTLEFIELD*/
+body.sdaw3 { 
+  background-color: #1b2838; /*Body de la página del cod*/
   color: #c7d5e0;
   font-family: "Motiva Sans", Sans-serif, Arial;
   margin: 0;
   background-image: url("../SDAW/multimedia/cod.jpg");
 }
 body.sdaw4 {
-  /**/
+  /*Body de la página del battlefield*/
   background-color: #1b2838;
   color: #c7d5e0;
   font-family: "Motiva Sans", Sans-serif, Arial;
@@ -277,11 +278,11 @@ body.sdaw4 {
   background-image: url("../SDAW/multimedia/battlefield.jpg");
 }
 body.sdaw4 h1 {
-  /**/
+  /*Color del h1 del Battlefield cambiado a negro*/
   color: black !important;
 }
 .sdaw-nav {
-  /**/
+  
   background: rgba(0, 0, 0, 0.8);
   padding: 15px 0;
   border-bottom: 2px solid var;
@@ -289,7 +290,7 @@ body.sdaw4 h1 {
   top: 0%;
 }
 .sdaw-nav .container {
-  /**/
+  
   max-width: 1000px;
   margin: auto;
   display: flex;
@@ -300,7 +301,7 @@ body.sdaw4 h1 {
 }
 
 .logo {
-  /**/
+  /*Estilo del logo*/
   color: var;
   text-decoration: none;
   font-weight: bold;
@@ -308,31 +309,31 @@ body.sdaw4 h1 {
   color: white;
 }
 .active-page {
-  /**/
+  
   font-size: 0.8rem;
   letter-spacing: 1px;
   color: var;
 }
 .pagina-juego {
-  /**/
+  /*Estilo de la clase main*/
   max-width: 1000px;
   margin: 40px auto;
   padding: 20px;
 }
 .header-juego {
-  /**/
+  /*Estilo del cod + barra lateral naranja */
   margin-bottom: 30px;
   border-left: 5px solid #ff6600;
   padding-left: 15px;
 }
 .header-juego2 {
-  /**/
+  /*Estilo del battlefield + barra lateral azul*/
   margin-bottom: 30px;
   border-left: 5px solid #3728b8;
   padding-left: 15px;
 }
 h1 {
-  /**/
+  /*Estilo del h1 general*/
   font-size: 2.5rem;
   color: white;
   text-transform: uppercase;
@@ -340,11 +341,11 @@ h1 {
   letter-spacing: -1px;
 }
 h1.pagina-juego {
-  /**/
+  
   color: black;
 }
 .banner {
-  /**/
+  /*Estilo del banner*/
   display: grid;
   grid-template-columns: 2fr 1fr;
   gap: 20px;
@@ -353,8 +354,8 @@ h1.pagina-juego {
   border-radius: 8px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.314);
 }
-#videoCod {
-  /**/
+#videoJuego {
+  /*Estilo de los vídeos promocionales*/
   width: 100%;
   height: auto;
   border-radius: 4px;
@@ -362,26 +363,26 @@ h1.pagina-juego {
   box-shadow: 0 0 15px rgba(255, 102, 0, 0.3);
 }
 #imgCod:hover {
-  /**/
+  /*Animación del botón de los juegos*/
   transform: scale(1.02);
 }
 .info-juego {
-  /**/
+  /*Estilo del párrafo con la info*/
   display: flex;
   flex-direction: column;
   justify-content: center;
 }
 .blue-text {
-  /**/
+  
   color: var;
   font-weight: bold;
 }
 .section-compra {
-  /**/
+  
   margin-top: 30px;
 }
 .compra {
-  /**/
+  /*Sección de la compra con un degradado*/
   background: linear-gradient(90deg, #1d2127 0%, #3b5f7c 100%);
   padding: 25px;
   border-radius: 4px;
@@ -391,13 +392,13 @@ h1.pagina-juego {
 }
 
 .compra h3 {
-  /**/
+  
   margin: 0;
   color: white;
   font-size: 1.2rem;
 }
 .price-tags {
-  /**/
+  
   background: #000;
   display: flex;
   align-items: center;
@@ -405,7 +406,7 @@ h1.pagina-juego {
   overflow: hidden;
 }
 .discount {
-  /**/
+  /*Panel con el descuento*/
   background: #4c6b22;
   color: #beee11;
   padding: 10px;
@@ -413,12 +414,12 @@ h1.pagina-juego {
   font-weight: bold;
 }
 .price {
-  /**/
+  /*Precio establecido*/
   padding: 0 15px;
   font-weight: bold;
 }
 .btn-sdaw {
-  /**/
+  /*Botón de añadir al carrito*/
   background: linear-gradient(to bottom, #87a713 0%, #c9e663 100%);
   border: none;
   color: white;
@@ -429,26 +430,26 @@ h1.pagina-juego {
   transition: filter 0.2s;
 }
 .btn-sdaw:hover {
-  /**/
+  /*Hover en el botón de añadir al carrito*/
   background: linear-gradient(to bottom, #8ed629 5%, #6aa621 95%);
   color: white;
   box-shadow: 0 0 10px rgba(142, 214, 41, 0.5);
   transform: translateY(-1px);
 }
 #imgLogo {
-  /**/
+  /*Logo SDAW escalado para que quepa arriba*/
   width: 40%;
   max-width: 400px;
   height: auto;
 }
 .requisitos {
-  /**/
+  /*Estilo del apartado requisitos en la página Cod*/
   border: 1px solid #cccccc;
   padding: 10px;
   text-align: left;
 }
 .roadmap-section {
-  /**/
+  /*Estilo del roadmap en Battlefield*/
   margin-top: 40px;
   background: rgba(22, 32, 45, 0.8);
   padding: 30px;
@@ -457,7 +458,7 @@ h1.pagina-juego {
 }
 
 .roadmap-section h3 {
-  /**/
+  /*Estilo del roadmap del Battlefield*/
   color: white;
   letter-spacing: 2px;
   margin-bottom: 20px;
@@ -467,7 +468,7 @@ h1.pagina-juego {
 }
 
 .main-footer {
-  /**/
+  /*Sección footer*/
   background-color: #000000;
   color: #8f98a0;
   padding: 40px 0 20px 0;
@@ -476,7 +477,7 @@ h1.pagina-juego {
 }
 
 .footer-content {
-  /**/
+  /*Contenido del footer*/
   display: flex;
   justify-content: space-between;
   gap: 40px;
@@ -484,13 +485,13 @@ h1.pagina-juego {
 }
 
 .footer-section {
-  /**/
+  
   flex: 1;
   min-width: 200px;
 }
 
 .footer-section h4 {
-  /**/
+  
   color: white;
   margin-bottom: 15px;
   text-transform: uppercase;
@@ -499,41 +500,40 @@ h1.pagina-juego {
 }
 
 .footer-section p {
-  /**/
+  
   font-size: 0.85rem;
   line-height: 1.5;
 }
 
 .footer-section ul {
-  /**/
+  
   list-style: none;
   padding: 0;
 }
 
 .footer-section ul li {
-  /**/
+  
   margin-bottom: 8px;
 }
 
 .footer-section ul li a {
-  /**/
+  /*Lista del footer*/
   color: #8f98a0;
   text-decoration: none;
   font-size: 0.85rem;
   transition: color 0.3s;
 }
-
 .footer-section ul li a:hover {
   color: #2ecc71; /* Verde al pasar el ratón */
 }
 
 .footer-section ul li a:hover {
-  /**/
-  color: #2ecc71;
+  
+  color: #2ecc71; /* Verde al pasar el ratón */
 }
 
 .footer-bottom {
-  /**/
+  
   text-align: center;
   margin-top: 40px;
   padding-top: 20px;
@@ -542,7 +542,7 @@ h1.pagina-juego {
 }
 
 .social-icons span {
-  /**/
+  /*Estilo de los iconos*/
   margin-right: 15px;
   cursor: pointer;
   font-weight: bold;
