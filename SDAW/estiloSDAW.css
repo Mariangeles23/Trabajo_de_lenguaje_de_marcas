@@ -849,100 +849,100 @@ h1.pagina-juego {
 }
 
 
-/*****SECCION ***************************************************** MARY/*****/
-/**/
+/********************************SECCION  MARIÁNGELES*****************************************/
+/*Estilos generales para la pagina de resident evil (sadw5)*/
 body.sdaw5{
-    color: #ece4e4 !important;
-    background-color: #1b2838;
-    background-image: url("../SDAW/multimedia/fondo_resident_evil0.jpg");
+    color: #ece4e4 !important; /* El color de texto principal*/
+    background-color: #1b2838; /* Para el fondo personalizado */
+    background-image: url("../SDAW/multimedia/fondo_resident_evil0.jpg"); /* Para el fondo , foto personalizada*/
    
 }
 
-/* Título en blanco */
+/* Estilos generales para la subpagina de layers of fear 2 (sdaw6)  */
 body.sdaw6{
-    color: #ffffff !important;
-    background-color: #1b2838;
-    background-image: url("../SDAW/multimedia/Fondo_layers_of_fear2.jpg");
+    color: #ffffff !important; /*El color de texto principal*/
+    background-color:greenyellow; /*Para el fondo */
+    background-image: url("../SDAW/multimedia/Fondo_layers_of_fear2.jpg"); /* Para el fondo , foto  personalizada*/
 }
 
-/* Acento rojo en el header del juego */
+/* La línea roja decorativa en el lateral  , el header del juego */
 .header-juego {
     border-left: 5px solid #cc2200;
 }
 
-/*  Para las fichas de los lords */
+/*  Para las fichas de los lords  (cuatro columnas)*/
 .fichas-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 15px;
+    grid-template-columns: repeat(4, 1fr); /*Cuatro columnas iguales*/
+    gap: 15px; /*Separación entre fichas*/
     margin-top: 15px;
 }
-/**/
+/*Estilo base de cada ficha*/
 .ficha {
     background: rgba(0, 0, 0, 0.5);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-top: 3px solid #cc2200;
+    border: 1px solid rgba(255, 255, 255, 0.08); /*borde suave*/
+    border-top: 3px solid #cc2200; /*Línea roja superior*/
     border-radius: 4px;
     padding: 15px;
     text-align: center;
-    transition: transform 0.2s, box-shadow 0.2s;
+    transition: transform 0.2s, box-shadow 0.2s; /*Animación al pasar el ratón*/
 }
-/**/
+/*El efecto hover de las fichas*/
 .ficha:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(204, 34, 0, 0.35);
+    transform: translateY(-5px); /*Se eleva*/
+    box-shadow: 0 8px 20px rgba(204, 34, 0, 0.35); /*Sombra color rojo fuerte*/
 }
-/**/
+/*Icono grande de cada ficha*/
 .ficha-icono {
     font-size: 2rem;
     margin-bottom: 8px;
 }
-/**/
+/*Titulo de cada ficha*/
 .ficha h4 {
-    color: #bbee11;
+    color: #bbee11; /*Verde neón*/
     font-size: 0.85rem;
     margin-bottom: 5px;
     text-transform: uppercase;
 }
-/**/
+/*Texto de cada ficha*/
 .ficha p {
     font-size: 0.78rem;
-    color: #8f98a0;
+    color: #8f98a0; /*Gris claro*/
     margin: 0;
 }
 
-/*Para las dos columnas */
+/* Contenedor para las dos columnas : tabla mas lista*/
 .dos-columnas {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1fr; /*Dos columnas iguales*/
     gap: 20px;
     margin-top: 30px;
 }
 
-/* Para el contenedor de la tabla */
+/* Para el contenedor de la tabla de información */
 .contenedor-tabla {
     background: rgba(0, 0, 0, 0.35);
-    border: 1px solid rgba(187, 238, 17, 0.2);
+    border: 1px solid rgba(187, 238, 17, 0.2);/*Verde suave*/
     border-radius: 6px;
     padding: 20px;
 }
-/**/
+/*Titulo de la tabla*/
 .contenedor-tabla h2 {
     color: #bbee11;
     font-size: 1rem;
     text-transform: uppercase;
-    border-bottom: 2px solid #cc2200;
+    border-bottom: 2px solid #cc2200;/*Linea roja*/
     padding-bottom: 6px;
     margin-bottom: 14px;
 }
-/**/
+/*Para la tabla completa*/
 .contenedor-tabla table {
     width: 100%;
-    border-collapse: collapse;
+    border-collapse: collapse; /*Quita espacios entre celdas*/
 }
-/**/
+/*Encabezados de la tabla*/
 .contenedor-tabla th {
-    background-color: #0b1628;
+    background-color: #0b1628; /*Azul oscuro*/
     color: #bbee11;
     text-align: left;
     padding: 9px 12px;
@@ -950,31 +950,31 @@ body.sdaw6{
     font-size: 0.82rem;
     text-transform: uppercase;
 }
-/**/
+/*Celdas de la tabla*/
 .contenedor-tabla td {
     padding: 8px 12px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
     font-size: 0.87rem;
     color: #c7d5e0;
 }
-/**/
+/*Filas pares con fondo distinto*/
 .contenedor-tabla tr:nth-child(even) td {
     background-color: rgba(11, 22, 40, 0.5);
 }
-/**/
+/*Última columna en blanco y negrita*/
 .contenedor-tabla td:last-child {
     color: #ffffff;
     font-weight: bold;
 }
 
-/* Para el contenedor de la lista */
+/* Para el contenedor de la lista "¿Por qué jugarlo?"*/
 .contenedor-lista {
     background: rgba(0, 0, 0, 0.35);
-    border: 1px solid rgba(204, 34, 0, 0.3);
+    border: 1px solid rgba(204, 34, 0, 0.3);/*borde rojo fuerte*/
     border-radius: 6px;
     padding: 20px;
 }
-/**/
+/*Título de la lista*/
 .contenedor-lista h2 {
     color: #bbee11;
     font-size: 1rem;
@@ -983,7 +983,7 @@ body.sdaw6{
     padding-bottom: 6px;
     margin-bottom: 14px;
 }
-/**/
+/*Lista sin viñetas*/
 .contenedor-lista ul {
     list-style: none;
     padding: 0;
@@ -992,21 +992,21 @@ body.sdaw6{
     flex-direction: column;
     gap: 8px;
 }
-/**/
+/*Elemntos de la lista*/
 .contenedor-lista ul li {
     padding: 7px 10px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
     font-size: 0.88rem;
     color: #c7d5e0;
 }
-/**/
+/*Flecha roja antes de cada elemento*/
 .contenedor-lista ul li::before {
     content: "▸ ";
     color: #cc2200;
     font-weight: bold;
 }
 
-/* ELEMENTO ANIMADO */
+/* Para el elemento animado de la oferta */
 .animado {
     margin-top: 30px;
     background: #0b1628;
@@ -1019,7 +1019,7 @@ body.sdaw6{
     position: relative;
     overflow: hidden;
 }
-/**/
+/*Efecto de luz pulsante*/
 .animado::before {
     content: '';
     position: absolute;
@@ -1027,12 +1027,12 @@ body.sdaw6{
     background: radial-gradient(ellipse at 50% 50%, rgba(204,34,0,0.1) 0%, transparent 70%);
     animation: pulso 2.5s ease-in-out infinite;
 }
-/**/
+/*Animación del pulso*/
 @keyframes pulso {
     0%, 100% { opacity: 0.3; }
     50%       { opacity: 1; }
 }
-/**/
+/*Para el icono de la calavera animado*/
 .calavera {
     font-size: 2.5rem;
     position: relative;
@@ -1040,34 +1040,34 @@ body.sdaw6{
     animation: oscilar 2s ease-in-out infinite;
     filter: drop-shadow(0 0 8px #cc2200);
 }
-/**/
+/*Animación de balanceo*/
 @keyframes oscilar {
     0%, 100% { transform: rotate(-10deg); }
     50%       { transform: rotate(10deg) scale(1.1); }
 }
-/**/
+/*Contenedor del texto animado*/
 .animado-texto {
     position: relative;
     z-index: 1;
 }
-/**/
+/*Texto principal parpadeante*/
 .animado-texto strong {
     display: block;
     color: #ffffff;
     font-size: 1rem;
     animation: parpadeo 2.5s linear infinite;
 }
-/**/
+/*Animacion del texto principal (parpadeo)*/
 @keyframes parpadeo {
     0%, 100% { opacity: 1; }
     50%       { opacity: 0.4; }
 }
-/**/
+/*Estilo del texto dentro del bloque animado*/
 .animado-texto span {
     color: #8f98a0;
     font-size: 0.85rem;
 }
-/**/
+/*Barra inferior */
 .barra-animada {
     height: 4px;
     background: linear-gradient(to right, #cc2200, #bbee11);
