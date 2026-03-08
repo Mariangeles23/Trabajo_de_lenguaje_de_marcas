@@ -1,4 +1,5 @@
-/*Fondo principal*/
+/*Página Index
+Fondo principal*/
 body {
   background-color: #1b2838;
   color: #c7d5e0;
@@ -136,13 +137,24 @@ body.sdaw2 {
 }
 
 .banner.sdaw1-2 {
-  display: grid;
+  display: grid; 
   grid-template-columns: 2fr 1fr;
   gap: 20px;
-  background: rgba(56, 56, 56, 0.51);
+  background: rgba(56, 56, 56, 0.8); /* Un poco más opaco que las otras subpaginas para leer mejor el texto */
   padding: 20px;
   border-radius: 8px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  align-items: center;
+}
+
+.banner.sdaw1-2 .cod {
+    flex: 2 1 500px; /* Ajustes para que el video de subpaginas se vea correctamente */
+}
+
+#videoCod {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
 }
 
 .section-compra .compra-terraria {
