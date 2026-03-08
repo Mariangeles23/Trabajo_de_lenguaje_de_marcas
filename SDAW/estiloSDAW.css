@@ -853,16 +853,17 @@ h1.pagina-juego {
 /*Estilos generales para la pagina de resident evil (sadw5)*/
 body.sdaw5{
     color: #ece4e4 !important; /* El color de texto principal*/
-    background-color: #1b2838; /* Para el fondo personalizado */
     background-image: url("../SDAW/multimedia/fondo_resident_evil0.jpg"); /* Para el fondo , foto personalizada*/
+    background-repeat: no-repeat;
    
 }
 
 /* Estilos generales para la subpagina de layers of fear 2 (sdaw6)  */
 body.sdaw6{
     color: #ffffff !important; /*El color de texto principal*/
-    background-color:greenyellow; /*Para el fondo */
     background-image: url("../SDAW/multimedia/Fondo_layers_of_fear2.jpg"); /* Para el fondo , foto  personalizada*/
+    background-repeat: no-repeat;
+    
 }
 
 /* La línea roja decorativa en el lateral  , el header del juego */
